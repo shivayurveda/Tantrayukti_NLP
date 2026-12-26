@@ -114,3 +114,6 @@ The repository includes the source workbooks and a compressed code
 archive. Please consult the associated paper for the precise
 experimental design, dataset preparation decisions, evaluation protocol,
 and results.
+
+## Additional experiments
+tantrayukti_code.zip also contains 07_context_merge.py (sentence context and label merging) and 08_segmentation.py (sandhi splitting, lemmas and grammatical tags; uses Vidyut 0.4.0).
